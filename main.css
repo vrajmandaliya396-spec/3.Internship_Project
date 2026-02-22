@@ -1,0 +1,255 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BODY
+========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+    min-height: 100vh;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+.sliderbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 280px;
+    height: 100vh;
+    background: #0f172a;
+    padding-top: 25px;
+    box-shadow: 4px 0 18px rgba(0,0,0,0.08);
+}
+
+.sliderbar h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.sliderbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #cbd5e1;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.sliderbar a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #2563eb;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sliderbar a:hover {
+    background: rgba(255,255,255,0.08);
+    padding-left: 28px;
+    color: #ffffff;
+}
+
+.sliderbar a:hover::before {
+    opacity: 1;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+.main-content {
+    margin-left: 280px;
+    padding: 110px 40px 40px 40px;
+}
+
+/* =========================================
+   TOP NAV BUTTON BAR
+========================================= */
+.nav_buttons {
+    position: fixed;
+    top: 0;
+    left: 280px;
+    right: 0;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 0 30px;
+
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    z-index: 1000;
+}
+
+.nav_buttons button {
+    padding: 10px 18px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.nav_buttons button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37,99,235,0.35);
+}
+
+.nav_buttons button:active {
+    transform: scale(0.96);
+}
+
+/* =========================================
+   COMMON CARD DESIGN
+========================================= */
+.login-box,
+.sap-container,
+.device-container,
+.plant-container,
+.user-project-association,
+.device-project,
+.profile-details,
+.user-menu-details {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    animation: fadeSlide 0.4s ease;
+}
+
+.login-box:hover,
+.sap-container:hover,
+.device-container:hover,
+.plant-container:hover,
+.user-project-association:hover,
+.device-project:hover,
+.profile-details:hover,
+.user-menu-details:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.10);
+}
+
+/* =========================================
+   HEADINGS
+========================================= */
+h1, h2, h3 {
+    color: #1e293b;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* =========================================
+   INPUTS & SELECTS
+========================================= */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.25s ease;
+    background: #ffffff;
+}
+
+input:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+/* =========================================
+   TABLES
+========================================= */
+.device-table,
+.data-table,
+.table-box table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.device-table th,
+.data-table th,
+.table-box th {
+    background: #e8f0ff;
+    color: #1e3a8a;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 1px solid #dbeafe;
+}
+
+.device-table td,
+.data-table td,
+.table-box td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.device-table tbody tr:hover,
+.data-table tbody tr:hover,
+.table-box tbody tr:hover {
+    background: #f1f5ff;
+}
+
+/* =========================================
+   CHECKBOX & RADIO
+========================================= */
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* =========================================
+   FORM ROWS
+========================================= */
+.form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Material Movement Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="title">Material Movement Register</div>
+    <div class="window-icons">
+      <span>—</span>
+      <span>⬜</span>
+      <span>✕</span>
+    </div>
+  </div>
+
+  <!-- MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <h3>Admin Masters</h3>
+      <ul>
+        <li onclick="loadPage('user')">User Master</li>
+        <li onclick="loadPage('sap')">SAP Document Master</li>
+        <li onclick="loadPage('device')">Device Approval</li>
+        <li onclick="loadPage('plant')">Plant Details</li>
+      </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <!-- TOOLBAR -->
+      <div class="toolbar">
+        <button id="addBtn">Add</button>
+        <button id="editBtn">Edit</button>
+        <button id="deleteBtn">Delete</button>
+        <button>Search</button>
+        <button id="saveBtn">Save</button>
+        <button id="cancelBtn">Cancel</button>
+        <button id="closeBtn">Close</button>
+      </div>
+
+      <!-- PAGE CONTENT -->
+      <div id="pageContent" class="page">
+        <h2>Welcome</h2>
+        <p>Select a module from the left menu.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
